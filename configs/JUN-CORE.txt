@@ -1,0 +1,15 @@
+Current configuration : 1842 bytes
+version 15.0
+service timestamps debug datetime msec
+service timestamps log datetime msec
+hostname JUN-CORE
+no ip routing
+!
+interface ge-0/0/0
+ no shutdown
+ switchport mode access
+!
+interface ge-0/0/1
+ no shutdown
+ switchport mode access
+end
